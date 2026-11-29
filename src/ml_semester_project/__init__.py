@@ -1,4 +1,5 @@
 from pathlib import Path
+import time
 
 import pandas as pd
 
@@ -7,14 +8,26 @@ from .experiment_runner import (
     run_final_test_evaluations,
     run_validation_experiments,
 )
+from .models.mlp import SELECTED_PARAMS as MLP_SELECTED_PARAMS
+from .models.mlp import TRAINING_SETTINGS as MLP_TRAINING_SETTINGS
+from .run_manifest import build_manifest, check_datasets, write_manifest
 from .visualize_results import save_result_charts
 
 
 def main() -> None:
+    started = time.perf_counter()
     data_dir = Path(__file__).parent / "data"
+    training_file = data_dir / "train-00000-of-00001.parquet"
+    test_file = data_dir / "test-00000-of-00001.parquet"
     training_data = pd.read_parquet(
-        data_dir / "train-00000-of-00001.parquet"
+        training_file
     ).reset_index().rename(columns={"index": "review_id"})
+    test_data = pd.read_parquet(
+        test_file
+    ).reset_index().rename(columns={"index": "review_id"})
+    # Stop before the long run if a table is broken (missing text, odd labels).
+    data_summary = check_datasets(training_data, test_data)
+
     validation_results, validation_predictions = run_validation_experiments(
         training_data,
         EXPERIMENT_PLAN,
@@ -28,9 +41,6 @@ def main() -> None:
         index=False,
     )
 
-    test_data = pd.read_parquet(
-        data_dir / "test-00000-of-00001.parquet"
-    ).reset_index().rename(columns={"index": "review_id"})
     test_results, test_predictions = run_final_test_evaluations(
         training_data,
         test_data,
@@ -48,6 +58,20 @@ def main() -> None:
         results_dir,
     )
 
+    manifest_path = write_manifest(
+        build_manifest(
+            EXPERIMENT_PLAN,
+            training_data,
+            {"train": training_file, "test": test_file},
+            data_summary,
+            runtime_seconds=time.perf_counter() - started,
+            model_settings={
+                "mlp": {**MLP_TRAINING_SETTINGS, **MLP_SELECTED_PARAMS}
+            },
+        ),
+        results_dir / "run-manifest.json",
+    )
+
     skipped_runs = (test_results["status"] == "not_implemented").sum()
     completed_runs = len(test_results) - skipped_runs
     print(
@@ -56,5 +80,6 @@ def main() -> None:
     )
     print(f"Saved validation results to {results_dir / 'validation-results.csv'}")
     print(f"Saved test results to {results_dir / 'test-results.csv'}")
+    print(f"Saved run manifest to {manifest_path}")
     for chart_path in chart_paths:
         print(f"Saved chart to {chart_path}")

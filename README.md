@@ -95,6 +95,7 @@ GPU.
 | Vocabulary stress test (rare-word removal) | `uv run python -m ml_semester_project.vocabulary_stress` | about 5 min | all |
 | Unigram versus unigram+bigram ablation | `uv run python -m ml_semester_project.ngram_ablation` | about 10 min | all |
 | Error analysis (reads the two previous results) | `uv run python -m ml_semester_project.error_analysis` | under 1 min | all |
+| Confidence intervals and paired model comparisons (read saved predictions) | `uv run python -m ml_semester_project.uncertainty_report` | seconds | all |
 | Figures | `uv run --with vl-convert-python python -m ml_semester_project.visualize_analysis` | under 1 min | all |
 | Unit tests | `uv run python -m unittest discover -s tests -t tests` | seconds | |
 
@@ -119,6 +120,8 @@ Everything is written to `src/ml_semester_project/output/`.
 | `vocabulary-stress-results.csv`, `vocabulary-stress-summary.csv`, `vocabulary-stress-predictions.parquet` | Every model at seven levels of rare-word removal |
 | `ngram-ablation-results.csv`, `ngram-ablation-summary.csv`, `ngram-ablation-predictions.parquet` | Every model with unigram and with unigram+bigram features |
 | `error-analysis-groups.csv`, `error-analysis-examples.csv` | Error rates by negation, rare words, and mixed polarity; representative errors |
+| `run-manifest.json` | Main entry point: data checksums and checks, package versions, git commit, plan, rows per training size, run time |
+| `test-accuracy-intervals.csv`, `test-paired-differences.csv` | Bootstrap 95% intervals and paired model differences (from `uncertainty_report`) |
 | `figures/` | One figure per result, as HTML, PNG, and PDF |
 
 The two prediction files of the main entry point repeat the full review text
@@ -135,6 +138,9 @@ text can be joined back.
 The design decisions behind the MLP, the vocabulary stress test, the ablation,
 and the error analysis, with the result tables, are explained in
 [`docs/mlp-vocabulary-ngram-experiments.md`](docs/mlp-vocabulary-ngram-experiments.md).
+The harness checks, the run manifest, the confidence intervals, and the
+nearest-centroid baseline are explained in
+[`docs/harness-and-baseline.md`](docs/harness-and-baseline.md).
 
 ## Repository layout
 
@@ -144,6 +150,10 @@ src/ml_semester_project/
   experiment_runner.py     experiment plan, split, training subsets, metrics
   features.py              shared text features (tokens, n-grams, vocabulary rule)
   models/                  one run_model function per model
+  data_checks.py           checks of the two review tables (labels, balance, duplicates)
+  run_manifest.py          record of data, versions, plan, and code behind a run
+  uncertainty.py           bootstrap intervals and paired comparisons
+  uncertainty_report.py    command-line report built on uncertainty.py
   experiment_support.py    helpers shared by the analysis experiments
   mlp_tuning.py            MLP hyperparameter search
   mlp_training_size.py     MLP training-size run
@@ -155,7 +165,7 @@ src/ml_semester_project/
   data/                    IMDb train and test files
   output/                  result tables, predictions, and figures
 tests/                     unit tests on small synthetic data
-docs/                      design notes
+docs/                      design notes (MLP and experiments; harness and baseline)
 ```
 
 ## Adding a model to the experiments
@@ -193,4 +203,7 @@ def run_model(training_data, evaluation_data, seed, features: FeatureConfig = RE
   last digits of the MLP results.
 - The `fit_seconds` and `run_seconds` columns record wall-clock time, so they
   change from run to run. Every other column is reproducible.
+- Each run of the main entry point writes `output/run-manifest.json` with the
+  data checksums, package versions, git commit, plan, and run time, so a result
+  file can be traced to the code and data that produced it.
 - The saved results were produced on November 18, 2026 on a 2-core Linux machine.
