@@ -19,6 +19,7 @@ from .models.control import run_model as run_control_model
 from .models.logistic_regression import run_model as run_logistic_regression
 from .models.mlp import run_model as run_mlp
 from .models.naive_bayes import run_model as run_naive_bayes
+from .models.nearest_centroid import run_model as run_nearest_centroid
 
 
 @dataclass(frozen=True)
@@ -29,6 +30,7 @@ class ExperimentPlan:
     repeat_seeds: tuple[int, ...] = (420, 421, 422)
     model_names: tuple[str, ...] = (
         "control",
+        "nearest_centroid",
         "logistic_regression",
         "mlp",
         "naive_bayes",
@@ -48,6 +50,8 @@ MODEL_RUNNERS: dict[str, ModelRunner] = {
     "logistic_regression": run_logistic_regression,
     "mlp": run_mlp,
     "naive_bayes": run_naive_bayes,
+    # Second baseline: the smallest model that reads the text (see its module).
+    "nearest_centroid": run_nearest_centroid,
 }
 PREDICTION_COLUMNS = [
     "evaluation_set",
@@ -105,13 +109,27 @@ def _stratified_training_subset(
             random_state=seed,
         )
 
+    # Ask scikit-learn for a whole number of reviews. A float train_size is
+    # multiplied and rounded down, so 0.7 of 22,500 reviews (15,749.999...)
+    # silently gave 15,749 reviews instead of 15,750.
+    training_rows = training_subset_size(len(train_pool), fraction)
+    if training_rows >= len(train_pool):
+        return train_pool.sample(frac=1.0, replace=False, random_state=seed)
+
     subset, _ = train_test_split(
         train_pool,
-        train_size=fraction,
+        train_size=training_rows,
         random_state=seed,
         stratify=train_pool["label"],
     )
     return subset
+
+
+def training_subset_size(pool_rows: int, fraction: float) -> int:
+    """Number of reviews in a training subset: ``fraction`` of the pool, rounded."""
+    if not 0 < fraction <= 1:
+        raise ValueError("train_fraction must be greater than 0 and at most 1")
+    return min(pool_rows, max(1, round(fraction * pool_rows)))
 
 
 def _call_model_runner(

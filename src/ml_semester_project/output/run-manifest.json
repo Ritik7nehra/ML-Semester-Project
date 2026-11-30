@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-11-29T19:24:32+00:00",
+  "runtime_seconds": 218,
+  "code": {
+    "commit": null,
+    "uncommitted_changes": null
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "pyarrow": "26.0.1",
+      "altair": "6.3.0"
+    }
+  },
+  "data": {
+    "files": {
+      "train": {
+        "sha256": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+      },
+      "test": {
+        "sha256": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da"
+      }
+    },
+    "train": {
+      "name": "train",
+      "rows": 25000,
+      "negative_reviews": 12500,
+      "positive_reviews": 12500,
+      "balanced": true,
+      "duplicate_texts_within": 96
+    },
+    "test": {
+      "name": "test",
+      "rows": 25000,
+      "negative_reviews": 12500,
+      "positive_reviews": 12500,
+      "balanced": true,
+      "duplicate_texts_within": 199
+    },
+    "test_reviews_also_in_train": {
+      "evaluation_reviews": 25000,
+      "also_in_training": 123
+    }
+  },
+  "plan": {
+    "validation_fraction": 0.1,
+    "split_seed": 420,
+    "training_fractions": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "repeat_seeds": [
+      420,
+      421,
+      422
+    ],
+    "model_names": [
+      "control",
+      "nearest_centroid",
+      "logistic_regression",
+      "mlp",
+      "naive_bayes"
+    ]
+  },
+  "partitions": {
+    "train_pool_rows": 22500,
+    "validation_rows": 2500,
+    "training_rows_by_fraction": {
+      "0.1": 2250,
+      "0.2": 4500,
+      "0.3": 6750,
+      "0.4": 9000,
+      "0.5": 11250,
+      "0.6": 13500,
+      "0.7": 15750,
+      "0.8": 18000,
+      "0.9": 20250,
+      "1.0": 22500
+    },
+    "final_test_training_rows": 25000
+  },
+  "features": {
+    "name": "unigram",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_document_frequency": 5
+  },
+  "experiments": {
+    "vocabulary_stress": {
+      "min_document_frequency_levels": [
+        5,
+        10,
+        20,
+        50,
+        100,
+        200,
+        500
+      ],
+      "reference_level": 5
+    },
+    "ngram_ablation": {
+      "feature_arms": [
+        {
+          "name": "unigram",
+          "ngram_range": [
+            1,
+            1
+          ],
+          "min_document_frequency": 5
+        },
+        {
+          "name": "unigram_bigram",
+          "ngram_range": [
+            1,
+            2
+          ],
+          "min_document_frequency": 5
+        }
+      ]
+    }
+  },
+  "model_settings": {
+    "mlp": {
+      "early_stopping": true,
+      "validation_fraction": 0.1,
+      "hidden_layer_sizes": [
+        64
+      ],
+      "alpha": 0.0001,
+      "max_iter": 200
+    }
+  }
+}

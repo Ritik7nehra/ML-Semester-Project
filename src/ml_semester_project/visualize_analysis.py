@@ -26,6 +26,7 @@ FIGURE_DIR = OUTPUT_DIR / "figures"
 
 MODEL_LABELS = {
     "control": "Majority baseline",
+    "nearest_centroid": "Nearest centroid",
     "logistic_regression": "Logistic regression",
     "mlp": "MLP",
     "naive_bayes": "Naive Bayes",
@@ -35,12 +36,14 @@ MODEL_LABELS = {
 # same information without color.
 MODEL_COLORS = {
     "control": "#898781",
+    "nearest_centroid": "#8e5bc4",
     "logistic_regression": "#2a78d6",
     "mlp": "#eb6834",
     "naive_bayes": "#1baf7a",
 }
 MODEL_SHAPES = {
     "control": "cross",
+    "nearest_centroid": "diamond",
     "logistic_regression": "circle",
     "mlp": "square",
     "naive_bayes": "triangle-up",
