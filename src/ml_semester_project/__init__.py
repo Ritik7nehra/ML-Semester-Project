@@ -8,8 +8,12 @@ from .experiment_runner import (
     run_final_test_evaluations,
     run_validation_experiments,
 )
+from .models.logistic_regression import SELECTED_PARAMS as LR_SELECTED_PARAMS
+from .models.logistic_regression import TRAINING_SETTINGS as LR_TRAINING_SETTINGS
 from .models.mlp import SELECTED_PARAMS as MLP_SELECTED_PARAMS
 from .models.mlp import TRAINING_SETTINGS as MLP_TRAINING_SETTINGS
+from .models.naive_bayes import SELECTED_PARAMS as NB_SELECTED_PARAMS
+from .models.naive_bayes import TRAINING_SETTINGS as NB_TRAINING_SETTINGS
 from .run_manifest import build_manifest, check_datasets, write_manifest
 from .visualize_results import save_result_charts
 
@@ -66,7 +70,9 @@ def main() -> None:
             data_summary,
             runtime_seconds=time.perf_counter() - started,
             model_settings={
-                "mlp": {**MLP_TRAINING_SETTINGS, **MLP_SELECTED_PARAMS}
+                "logistic_regression": {**LR_TRAINING_SETTINGS, **LR_SELECTED_PARAMS},
+                "mlp": {**MLP_TRAINING_SETTINGS, **MLP_SELECTED_PARAMS},
+                "naive_bayes": {**NB_TRAINING_SETTINGS, **NB_SELECTED_PARAMS},
             },
         ),
         results_dir / "run-manifest.json",

@@ -12,6 +12,19 @@ validation,reference,control,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.00
 validation,reference,control,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.4991999999999999,0.0,0.0,0.0
 validation,reference,control,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.4864,0.0,0.0,0.0
 validation,reference,control,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.5072,0.0,0.0,0.0
+validation,reference,logistic_regression,all,,All reviews,2500,,,0.5,3,0.10159999999999998,0.0,0.0,0.0
+validation,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.05314009661835748,0.0,0.0,0.0
+validation,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.05161290322580645,0.0,0.0,0.0
+validation,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.1193548387096774,0.0,0.0,0.0
+validation,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.18035426731078905,0.0,0.0,0.0
+validation,reference,logistic_regression,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.08800000000000001,0.0,0.0,0.0
+validation,reference,logistic_regression,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.104,0.0,0.0,0.0
+validation,reference,logistic_regression,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.1088,0.0,0.0,0.0
+validation,reference,logistic_regression,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.10559999999999999,0.0,0.0,0.0
+validation,reference,logistic_regression,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.0944,0.0,0.0,0.0
+validation,reference,logistic_regression,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.09600000000000002,0.0,0.0,0.0
+validation,reference,logistic_regression,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.1024,0.0,0.0,0.0
+validation,reference,logistic_regression,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.11359999999999999,0.0,0.0,0.0
 validation,reference,mlp,all,,All reviews,2500,,,0.5,3,0.09653333333333335,0.0016653327995728995,0.0,0.0296
 validation,reference,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.05475040257648953,0.0016103059581320436,0.0,0.01932367149758454
 validation,reference,mlp,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.05161290322580645,0.001612903225806447,0.0,0.0032258064516129032
@@ -25,6 +38,32 @@ validation,reference,mlp,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006
 validation,reference,mlp,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.09226666666666666,0.0024440403706431106,0.0,0.0208
 validation,reference,mlp,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.08213333333333334,0.0033306655991458154,0.0,0.0336
 validation,reference,mlp,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.11466666666666665,0.002444040370643114,0.0,0.0368
+validation,reference,naive_bayes,all,,All reviews,2500,,,0.5,3,0.1464,0.0,0.0,0.0
+validation,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.08695652173913043,0.0,0.0,0.0
+validation,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.07741935483870968,0.0,0.0,0.0
+validation,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.17258064516129032,0.0,0.0,0.0
+validation,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.249597423510467,0.0,0.0,0.0
+validation,reference,naive_bayes,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.1104,0.0,0.0,0.0
+validation,reference,naive_bayes,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.1552,0.0,0.0,0.0
+validation,reference,naive_bayes,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.1504,0.0,0.0,0.0
+validation,reference,naive_bayes,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.1696,0.0,0.0,0.0
+validation,reference,naive_bayes,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.1488,0.0,0.0,0.0
+validation,reference,naive_bayes,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.1472,0.0,0.0,0.0
+validation,reference,naive_bayes,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.136,0.0,0.0,0.0
+validation,reference,naive_bayes,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.1536,0.0,0.0,0.0
+validation,reference,nearest_centroid,all,,All reviews,2500,,,0.5,3,0.19919999999999996,0.0,0.0,0.0
+validation,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.12077294685990338,0.0,0.0,0.0
+validation,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.1193548387096774,0.0,0.0,0.0
+validation,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.22903225806451613,0.0,0.0,0.0
+validation,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.32689210950080516,0.0,0.0,0.0
+validation,reference,nearest_centroid,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.1824,0.0,0.0,0.0
+validation,reference,nearest_centroid,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.2016,0.0,0.0,0.0
+validation,reference,nearest_centroid,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.1856,0.0,0.0,0.0
+validation,reference,nearest_centroid,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.22719999999999999,0.0,0.0,0.0
+validation,reference,nearest_centroid,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.19200000000000003,0.0,0.0,0.0
+validation,reference,nearest_centroid,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.19200000000000003,0.0,0.0,0.0
+validation,reference,nearest_centroid,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.1984,0.0,0.0,0.0
+validation,reference,nearest_centroid,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.2144,0.0,0.0,0.0
 validation,unigram+bigram,control,all,,All reviews,2500,,,0.5,3,0.5,0.0,0.0,0.0
 validation,unigram+bigram,control,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.40418679549114334,0.0,0.0,0.0
 validation,unigram+bigram,control,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.38548387096774195,0.0,0.0,0.0
@@ -38,8 +77,21 @@ validation,unigram+bigram,control,rare_words,rare_word_share,Q1 (lowest),625,0.0
 validation,unigram+bigram,control,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.4991999999999999,0.0,0.0,0.0
 validation,unigram+bigram,control,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.4864,0.0,0.0,0.0
 validation,unigram+bigram,control,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.5072,0.0,0.0,0.0
+validation,unigram+bigram,logistic_regression,all,,All reviews,2500,,,0.5,3,0.0908,0.0,-0.010799999999999976,0.0
+validation,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.05475040257648953,0.0,0.0016103059581320522,0.0
+validation,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.04516129032258064,0.0,-0.006451612903225809,0.0
+validation,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.11290322580645161,0.0,-0.006451612903225795,0.0
+validation,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.1497584541062802,0.0,-0.030595813204508854,0.0
+validation,unigram+bigram,logistic_regression,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.08639999999999999,0.0,-0.001600000000000018,0.0
+validation,unigram+bigram,logistic_regression,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.08800000000000001,0.0,-0.015999999999999986,0.0
+validation,unigram+bigram,logistic_regression,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.0912,0.0,-0.01759999999999999,0.0
+validation,unigram+bigram,logistic_regression,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.0976,0.0,-0.00799999999999998,0.0
+validation,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.0768,0.0,-0.017600000000000005,0.0
+validation,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.1008,0.0,0.004799999999999985,0.0
+validation,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.0784,0.0,-0.024000000000000007,0.0
+validation,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.1072,0.0,-0.006399999999999989,0.0
 validation,unigram+bigram,mlp,all,,All reviews,2500,,,0.5,3,0.08306666666666666,0.0010066445913694308,-0.013466666666666682,0.0288
-validation,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.05689747718733226,0.0009297105784051972,0.0021470746108427294,0.01932367149758454
+validation,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.05689747718733226,0.000929710578405197,0.0021470746108427294,0.01932367149758454
 validation,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.0478494623655914,0.001862420223192343,-0.003763440860215052,0.00967741935483871
 validation,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.1064516129032258,0.00703048216700109,-0.007526881720430104,0.043548387096774194
 validation,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.12023617820719269,0.004648552892025976,-0.04562533548040794,0.043478260869565216
@@ -51,6 +103,32 @@ validation,unigram+bigram,mlp,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.0
 validation,unigram+bigram,mlp,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.06986666666666667,0.002444040370643113,-0.02239999999999999,0.024
 validation,unigram+bigram,mlp,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.0816,0.0016000000000000007,-0.0005333333333333301,0.0256
 validation,unigram+bigram,mlp,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.09546666666666666,0.0033306655991458163,-0.019199999999999995,0.0432
+validation,unigram+bigram,naive_bayes,all,,All reviews,2500,,,0.5,3,0.1128,0.0,-0.033600000000000005,0.0
+validation,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.057971014492753624,0.0,-0.02898550724637681,0.0
+validation,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.06935483870967742,0.0,-0.008064516129032265,0.0
+validation,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.15,0.0,-0.022580645161290325,0.0
+validation,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.17552334943639292,0.0,-0.07407407407407407,0.0
+validation,unigram+bigram,naive_bayes,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.0928,0.0,-0.017600000000000005,0.0
+validation,unigram+bigram,naive_bayes,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.11359999999999999,0.0,-0.04160000000000001,0.0
+validation,unigram+bigram,naive_bayes,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.1168,0.0,-0.033600000000000005,0.0
+validation,unigram+bigram,naive_bayes,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.128,0.0,-0.0416,0.0
+validation,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.1072,0.0,-0.041599999999999984,0.0
+validation,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.11520000000000001,0.0,-0.03199999999999999,0.0
+validation,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.112,0.0,-0.024000000000000007,0.0
+validation,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.1168,0.0,-0.036799999999999986,0.0
+validation,unigram+bigram,nearest_centroid,all,,All reviews,2500,,,0.5,3,0.1724,0.0,-0.026799999999999963,0.0
+validation,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q1 (lowest),621,0.0,0.0625,0.40418679549114334,3,0.0966183574879227,0.0,-0.024154589371980673,0.0
+validation,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q2,620,0.0625,0.2,0.38548387096774195,3,0.1032258064516129,0.0,-0.016129032258064502,0.0
+validation,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q3,620,0.2,0.3333333333333333,0.5370967741935484,3,0.2080645161290323,0.0,-0.02096774193548384,0.0
+validation,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q4 (highest),621,0.3333333333333333,0.5,0.6682769726247987,3,0.28180354267310787,0.0,-0.045088566827697296,0.0
+validation,unigram+bigram,nearest_centroid,negation,negation_rate,Q1 (lowest),625,0.0,0.8670520231213873,0.664,3,0.1616,0.0,-0.020800000000000013,0.0
+validation,unigram+bigram,nearest_centroid,negation,negation_rate,Q2,625,0.8695652173913043,1.6163793103448276,0.544,3,0.1744,0.0,-0.027200000000000002,0.0
+validation,unigram+bigram,nearest_centroid,negation,negation_rate,Q3,625,1.6181229773462784,2.5,0.448,3,0.1584,0.0,-0.027199999999999974,0.0
+validation,unigram+bigram,nearest_centroid,negation,negation_rate,Q4 (highest),625,2.5,11.764705882352942,0.344,3,0.1952,0.0,-0.03199999999999997,0.0
+validation,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q1 (lowest),625,0.0,0.006006006006006006,0.5072,3,0.1568,0.0,-0.03520000000000004,0.0
+validation,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q2,625,0.006024096385542169,0.014367816091954023,0.4992,3,0.17279999999999998,0.0,-0.01920000000000005,0.0
+validation,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q3,625,0.014388489208633094,0.02576112412177986,0.4864,3,0.17279999999999998,0.0,-0.02560000000000001,0.0
+validation,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q4 (highest),625,0.02577319587628866,0.156794425087108,0.5072,3,0.1872,0.0,-0.027200000000000002,0.0
 test,reference,control,all,,All reviews,25000,,,0.5,3,0.5,0.0,0.0,0.0
 test,reference,control,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.448443579766537,0.0,0.0,0.0
 test,reference,control,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.3470082698232528,0.0,0.0,0.0
@@ -64,10 +142,23 @@ test,reference,control,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.0074074
 test,reference,control,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.46752,0.0,0.0,0.0
 test,reference,control,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.49391999999999997,0.0,0.0,0.0
 test,reference,control,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.57888,0.0,0.0,0.0
+test,reference,logistic_regression,all,,All reviews,25000,,,0.5,3,0.10985333333333332,0.00010066445913694659,0.0,0.00036
+test,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.0740380458279291,9.360412924604794e-05,0.0,0.00016212710765239947
+test,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.053348467650397274,0.0,0.0,0.0
+test,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.12577698502783632,9.361930747359168e-05,0.0,0.00016215339711366953
+test,reference,logistic_regression,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.18352788586251623,0.0004289480076304641,0.0,0.0011348897535667965
+test,reference,logistic_regression,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.10554666666666668,9.237604307033736e-05,0.0,0.00016
+test,reference,logistic_regression,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.11333333333333334,9.237604307033435e-05,0.0,0.0008
+test,reference,logistic_regression,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.10928,0.0,0.0,0.0
+test,reference,logistic_regression,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.11125333333333333,0.0002444040370643091,0.0,0.00048
+test,reference,logistic_regression,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.09914666666666666,0.0002444040370643159,0.0,0.00048
+test,reference,logistic_regression,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.09936,0.0,0.0,0.0
+test,reference,logistic_regression,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.11152,0.0,0.0,0.00032
+test,reference,logistic_regression,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.12938666666666668,0.0001847520861406687,0.0,0.00064
 test,reference,mlp,all,,All reviews,25000,,,0.5,3,0.11454666666666667,0.0007203702751594728,0.0,0.0412
-test,reference,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.07798313878080415,0.0007066956782653466,0.0,0.027237354085603113
+test,reference,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.07798313878080415,0.0007066956782653467,0.0,0.027237354085603113
 test,reference,mlp,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.05437543916545051,0.0007489544597887139,0.0,0.013134425166207232
-test,reference,mlp,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.12864169504351117,0.0016242342793704957,0.0,0.04199772985244041
+test,reference,mlp,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.12864169504351117,0.001624234279370496,0.0,0.04199772985244041
 test,reference,mlp,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.19368785127539992,0.0007997540308554198,0.0,0.07992866407263294
 test,reference,mlp,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.10959999999999999,0.0006400000000000017,0.0,0.03968
 test,reference,mlp,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.11856,0.0008466404195406726,0.0,0.0408
@@ -77,6 +168,32 @@ test,reference,mlp,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.00740740740
 test,reference,mlp,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.10618666666666667,0.0005619015334854775,0.0,0.03584
 test,reference,mlp,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.11242666666666667,0.0005143280405862872,0.0,0.044
 test,reference,mlp,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.13984,0.0019464840096954281,0.0,0.052
+test,reference,naive_bayes,all,,All reviews,25000,,,0.5,3,0.19008,0.0,0.0,0.0
+test,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.12159533073929961,0.0,0.0,0.0
+test,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.07783363061456137,0.0,0.0,0.0
+test,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.21161018323333872,0.0,0.0,0.0
+test,reference,naive_bayes,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.34095330739299606,0.0,0.0,0.0
+test,reference,naive_bayes,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.17279999999999998,0.0,0.0,0.0
+test,reference,naive_bayes,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.18624,0.0,0.0,0.0
+test,reference,naive_bayes,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.20416,0.0,0.0,0.0
+test,reference,naive_bayes,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.19712,0.0,0.0,0.0
+test,reference,naive_bayes,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.18543999999999997,0.0,0.0,0.0
+test,reference,naive_bayes,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.18464,0.0,0.0,0.0
+test,reference,naive_bayes,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.17712000000000003,0.0,0.0,0.0
+test,reference,naive_bayes,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.21312,0.0,0.0,0.0
+test,reference,nearest_centroid,all,,All reviews,25000,,,0.5,3,0.19464,0.0,0.0,0.0
+test,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.12808041504539558,0.0,0.0,0.0
+test,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.10296740716718016,0.0,0.0,0.0
+test,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.22814982973893302,0.0,0.0,0.0
+test,reference,nearest_centroid,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.31841763942931256,0.0,0.0,0.0
+test,reference,nearest_centroid,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.18255999999999997,0.0,0.0,0.0
+test,reference,nearest_centroid,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.19472,0.0,0.0,0.0
+test,reference,nearest_centroid,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.2056,0.0,0.0,0.0
+test,reference,nearest_centroid,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.19568,0.0,0.0,0.0
+test,reference,nearest_centroid,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.1736,0.0,0.0,0.0
+test,reference,nearest_centroid,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.18416,0.0,0.0,0.0
+test,reference,nearest_centroid,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.19712,0.0,0.0,0.0
+test,reference,nearest_centroid,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.22368,0.0,0.0,0.0
 test,unigram+bigram,control,all,,All reviews,25000,,,0.5,3,0.5,0.0,0.0,0.0
 test,unigram+bigram,control,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.448443579766537,0.0,0.0,0.0
 test,unigram+bigram,control,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.3470082698232528,0.0,0.0,0.0
@@ -90,6 +207,19 @@ test,unigram+bigram,control,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.00
 test,unigram+bigram,control,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.46752,0.0,0.0,0.0
 test,unigram+bigram,control,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.49391999999999997,0.0,0.0,0.0
 test,unigram+bigram,control,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.57888,0.0,0.0,0.0
+test,unigram+bigram,logistic_regression,all,,All reviews,25000,,,0.5,3,0.09514666666666666,4.618802153517619e-05,-0.01470666666666666,8e-05
+test,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.06295936013834846,9.360412924604794e-05,-0.011078685689580633,0.00016212710765239947
+test,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.04702448516296417,0.0,-0.006323982487433107,0.0
+test,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.11048051456678017,9.361930747358266e-05,-0.015296470461056158,0.00016215339711366953
+test,unigram+bigram,logistic_regression,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.1577496757457847,0.0,-0.025778210116731537,0.0
+test,unigram+bigram,logistic_regression,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.09056000000000002,0.0,-0.014986666666666662,0.0
+test,unigram+bigram,logistic_regression,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.09946666666666666,0.00018475208614068074,-0.01386666666666668,0.00032
+test,unigram+bigram,logistic_regression,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.09536,0.0,-0.013920000000000002,0.0
+test,unigram+bigram,logistic_regression,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.0952,0.0,-0.016053333333333322,0.0
+test,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.08256,0.0,-0.016586666666666666,0.0
+test,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.08352,0.0,-0.015840000000000007,0.0
+test,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.09925333333333335,9.237604307034236e-05,-0.012266666666666648,0.00016
+test,unigram+bigram,logistic_regression,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.11525333333333333,9.237604307034637e-05,-0.014133333333333345,0.00016
 test,unigram+bigram,mlp,all,,All reviews,25000,,,0.5,3,0.09390666666666665,0.0005745723047044159,-0.02064000000000002,0.0336
 test,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.06690445309122352,0.00024765324767379073,-0.011078685689580633,0.022535667963683528
 test,unigram+bigram,mlp,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.04626776930976704,0.000950132199948486,-0.008107669855683473,0.01362088535754824
@@ -103,3 +233,29 @@ test,unigram+bigram,mlp,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407
 test,unigram+bigram,mlp,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.08138666666666666,0.001222020185321562,-0.024800000000000003,0.03008
 test,unigram+bigram,mlp,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.09727999999999999,0.00032000000000000084,-0.015146666666666683,0.03552
 test,unigram+bigram,mlp,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.11653333333333334,0.0013607840876984634,-0.023306666666666656,0.04128
+test,unigram+bigram,naive_bayes,all,,All reviews,25000,,,0.5,3,0.14444,0.0,-0.045639999999999986,0.0
+test,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.09533073929961089,0.0,-0.02626459143968872,0.0
+test,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.06453705205124047,0.0,-0.013296578563320907,0.0
+test,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.16215339711366952,0.0,-0.049456786119669194,0.0
+test,unigram+bigram,naive_bayes,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.2512970168612192,0.0,-0.08965629053177687,0.0
+test,unigram+bigram,naive_bayes,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.13328,0.0,-0.03951999999999997,0.0
+test,unigram+bigram,naive_bayes,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.14448,0.0,-0.04175999999999999,0.0
+test,unigram+bigram,naive_bayes,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.15824,0.0,-0.045920000000000016,0.0
+test,unigram+bigram,naive_bayes,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.14176,0.0,-0.05535999999999999,0.0
+test,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.1336,0.0,-0.05183999999999997,0.0
+test,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.13504,0.0,-0.049600000000000005,0.0
+test,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.1408,0.0,-0.03632000000000002,0.0
+test,unigram+bigram,naive_bayes,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.16832,0.0,-0.044800000000000006,0.0
+test,unigram+bigram,nearest_centroid,all,,All reviews,25000,,,0.5,3,0.16824000000000003,0.0,-0.02639999999999998,0.0
+test,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q1 (lowest),6168,0.0,0.0,0.448443579766537,3,0.11267833981841764,0.0,-0.015402075226977938,0.0
+test,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q2,6167,0.0,0.2,0.3470082698232528,3,0.08561699367601751,0.0,-0.017350413491162647,0.0
+test,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q3,6167,0.2,0.3333333333333333,0.5464569482730663,3,0.19831360467001782,0.0,-0.0298362250689152,0.0
+test,unigram+bigram,nearest_centroid,mixed_polarity,mixed_polarity_share,Q4 (highest),6168,0.3333333333333333,0.5,0.6431582360570688,3,0.27545395590142674,0.0,-0.04296368352788582,0.0
+test,unigram+bigram,nearest_centroid,negation,negation_rate,Q1 (lowest),6250,0.0,0.8810572687224669,0.66176,3,0.1608,0.0,-0.021759999999999974,0.0
+test,unigram+bigram,nearest_centroid,negation,negation_rate,Q2,6250,0.8810572687224669,1.6326530612244898,0.55264,3,0.16816,0.0,-0.02656,0.0
+test,unigram+bigram,nearest_centroid,negation,negation_rate,Q3,6250,1.6326530612244898,2.484472049689441,0.4472,3,0.17664,0.0,-0.028960000000000014,0.0
+test,unigram+bigram,nearest_centroid,negation,negation_rate,Q4 (highest),6250,2.484472049689441,15.384615384615385,0.3384,3,0.16736000000000004,0.0,-0.028319999999999956,0.0
+test,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q1 (lowest),6250,0.0,0.007407407407407408,0.45968,3,0.1464,0.0,-0.027200000000000002,0.0
+test,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q2,6250,0.007407407407407408,0.01652892561983471,0.46752,3,0.15936,0.0,-0.02479999999999999,0.0
+test,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q3,6250,0.01652892561983471,0.029411764705882353,0.49392,3,0.17072,0.0,-0.02639999999999998,0.0
+test,unigram+bigram,nearest_centroid,rare_words,rare_word_share,Q4 (highest),6250,0.029411764705882353,0.23423423423423423,0.57888,3,0.19648,0.0,-0.027200000000000002,0.0

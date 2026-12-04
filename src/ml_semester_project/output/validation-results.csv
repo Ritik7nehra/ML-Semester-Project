@@ -1,121 +1,151 @@
-model_name,train_fraction,seed,evaluation_set,split_seed,validation_fraction,status,training_rows,accuracy,precision_macro,recall_macro,f1_macro,confusion_matrix,reason
-control,0.1,420,validation,420,0.1,completed,2250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.1,421,validation,420,0.1,completed,2250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.1,422,validation,420,0.1,completed,2250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.2,420,validation,420,0.1,completed,4500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.2,421,validation,420,0.1,completed,4500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.2,422,validation,420,0.1,completed,4500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.3,420,validation,420,0.1,completed,6750.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.3,421,validation,420,0.1,completed,6750.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.3,422,validation,420,0.1,completed,6750.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.4,420,validation,420,0.1,completed,9000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.4,421,validation,420,0.1,completed,9000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.4,422,validation,420,0.1,completed,9000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.5,420,validation,420,0.1,completed,11250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.5,421,validation,420,0.1,completed,11250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.5,422,validation,420,0.1,completed,11250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.6,420,validation,420,0.1,completed,13500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.6,421,validation,420,0.1,completed,13500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.6,422,validation,420,0.1,completed,13500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.7,420,validation,420,0.1,completed,15749.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.7,421,validation,420,0.1,completed,15749.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.7,422,validation,420,0.1,completed,15749.0,0.5,0.25,0.5,0.3333333333333333,"[[0, 1250], [0, 1250]]",
-control,0.8,420,validation,420,0.1,completed,18000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.8,421,validation,420,0.1,completed,18000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.8,422,validation,420,0.1,completed,18000.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.9,420,validation,420,0.1,completed,20250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.9,421,validation,420,0.1,completed,20250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,0.9,422,validation,420,0.1,completed,20250.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,1.0,420,validation,420,0.1,completed,22500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,1.0,421,validation,420,0.1,completed,22500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-control,1.0,422,validation,420,0.1,completed,22500.0,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]",
-logistic_regression,0.1,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.1,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.1,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.2,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.2,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.2,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.3,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.3,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.3,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.4,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.4,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.4,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.5,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.5,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.5,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.6,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.6,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.6,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.7,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.7,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.7,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.8,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.8,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.8,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.9,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.9,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,0.9,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,1.0,420,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,1.0,421,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-logistic_regression,1.0,422,validation,420,0.1,not_implemented,,,,,,,The logistic regression model is not implemented yet
-mlp,0.1,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.1,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.1,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.2,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.2,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.2,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.3,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.3,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.3,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.4,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.4,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.4,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.5,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.5,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.5,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.6,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.6,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.6,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.7,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.7,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.7,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.8,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.8,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.8,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.9,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.9,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,0.9,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,1.0,420,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,1.0,421,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-mlp,1.0,422,validation,420,0.1,not_implemented,,,,,,,The MLP model is not implemented yet
-naive_bayes,0.1,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.1,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.1,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.2,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.2,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.2,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.3,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.3,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.3,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.4,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.4,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.4,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.5,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.5,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.5,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.6,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.6,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.6,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.7,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.7,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.7,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.8,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.8,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.8,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.9,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.9,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,0.9,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,1.0,420,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,1.0,421,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
-naive_bayes,1.0,422,validation,420,0.1,not_implemented,,,,,,,The Naive Bayes model is not implemented yet
+model_name,train_fraction,seed,evaluation_set,split_seed,validation_fraction,status,training_rows,accuracy,precision_macro,recall_macro,f1_macro,confusion_matrix
+control,0.1,420,validation,420,0.1,completed,2250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.1,421,validation,420,0.1,completed,2250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.1,422,validation,420,0.1,completed,2250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.2,420,validation,420,0.1,completed,4500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.2,421,validation,420,0.1,completed,4500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.2,422,validation,420,0.1,completed,4500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.3,420,validation,420,0.1,completed,6750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.3,421,validation,420,0.1,completed,6750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.3,422,validation,420,0.1,completed,6750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.4,420,validation,420,0.1,completed,9000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.4,421,validation,420,0.1,completed,9000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.4,422,validation,420,0.1,completed,9000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.5,420,validation,420,0.1,completed,11250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.5,421,validation,420,0.1,completed,11250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.5,422,validation,420,0.1,completed,11250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.6,420,validation,420,0.1,completed,13500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.6,421,validation,420,0.1,completed,13500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.6,422,validation,420,0.1,completed,13500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.7,420,validation,420,0.1,completed,15750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.7,421,validation,420,0.1,completed,15750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.7,422,validation,420,0.1,completed,15750,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.8,420,validation,420,0.1,completed,18000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.8,421,validation,420,0.1,completed,18000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.8,422,validation,420,0.1,completed,18000,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.9,420,validation,420,0.1,completed,20250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.9,421,validation,420,0.1,completed,20250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,0.9,422,validation,420,0.1,completed,20250,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,1.0,420,validation,420,0.1,completed,22500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,1.0,421,validation,420,0.1,completed,22500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+control,1.0,422,validation,420,0.1,completed,22500,0.5,0.25,0.5,0.3333333333333333,"[[1250, 0], [1250, 0]]"
+nearest_centroid,0.1,420,validation,420,0.1,completed,2250,0.8076,0.80815398691151,0.8076,0.8075134888624343,"[[983, 267], [214, 1036]]"
+nearest_centroid,0.1,421,validation,420,0.1,completed,2250,0.798,0.798578047099184,0.798,0.7979021846573742,"[[970, 280], [225, 1025]]"
+nearest_centroid,0.1,422,validation,420,0.1,completed,2250,0.8044,0.8044563122395119,0.8044,0.804390955037761,"[[997, 253], [236, 1014]]"
+nearest_centroid,0.2,420,validation,420,0.1,completed,4500,0.814,0.8152592209908505,0.8140000000000001,0.8138140821899116,"[[978, 272], [193, 1057]]"
+nearest_centroid,0.2,421,validation,420,0.1,completed,4500,0.8024,0.8027751505225034,0.8024,0.8023387724581567,"[[981, 269], [225, 1025]]"
+nearest_centroid,0.2,422,validation,420,0.1,completed,4500,0.8052,0.8053643593127564,0.8051999999999999,0.8051737841843999,"[[992, 258], [229, 1021]]"
+nearest_centroid,0.3,420,validation,420,0.1,completed,6750,0.8108,0.8118059608631751,0.8108,0.8106472756666617,"[[978, 272], [201, 1049]]"
+nearest_centroid,0.3,421,validation,420,0.1,completed,6750,0.804,0.8044871794871795,0.804,0.803921568627451,"[[980, 270], [220, 1030]]"
+nearest_centroid,0.3,422,validation,420,0.1,completed,6750,0.8024,0.8025518083953804,0.8024,0.8023752099463357,"[[989, 261], [233, 1017]]"
+nearest_centroid,0.4,420,validation,420,0.1,completed,9000,0.8088,0.8097165628073095,0.8088,0.8086584378586653,"[[977, 273], [205, 1045]]"
+nearest_centroid,0.4,421,validation,420,0.1,completed,9000,0.8016,0.8019741580608036,0.8016000000000001,0.8015385245733719,"[[980, 270], [226, 1024]]"
+nearest_centroid,0.4,422,validation,420,0.1,completed,9000,0.8036,0.803959693743188,0.8036,0.8035418798297289,"[[983, 267], [224, 1026]]"
+nearest_centroid,0.5,420,validation,420,0.1,completed,11250,0.808,0.8088610552041403,0.808,0.8078660903503305,"[[977, 273], [207, 1043]]"
+nearest_centroid,0.5,421,validation,420,0.1,completed,11250,0.804,0.8044489282115836,0.804,0.8039277199146693,"[[981, 269], [221, 1029]]"
+nearest_centroid,0.5,422,validation,420,0.1,completed,11250,0.8016,0.8019408791749534,0.8016000000000001,0.8015439877751096,"[[981, 269], [227, 1023]]"
+nearest_centroid,0.6,420,validation,420,0.1,completed,13500,0.8048,0.8056521091760454,0.8048,0.8046638585228361,"[[973, 277], [211, 1039]]"
+nearest_centroid,0.6,421,validation,420,0.1,completed,13500,0.8028,0.8032286925964451,0.8028,0.802730276989099,"[[980, 270], [223, 1027]]"
+nearest_centroid,0.6,422,validation,420,0.1,completed,13500,0.8036,0.8040298252056828,0.8036000000000001,0.8035305598410702,"[[981, 269], [222, 1028]]"
+nearest_centroid,0.7,420,validation,420,0.1,completed,15750,0.8032,0.8039477601215406,0.8031999999999999,0.8030788856378227,"[[973, 277], [215, 1035]]"
+nearest_centroid,0.7,421,validation,420,0.1,completed,15750,0.8008,0.8015418411759876,0.8008,0.8006774086334059,"[[970, 280], [218, 1032]]"
+nearest_centroid,0.7,422,validation,420,0.1,completed,15750,0.8004,0.8009410197276254,0.8004,0.8003102514394069,"[[974, 276], [223, 1027]]"
+nearest_centroid,0.8,420,validation,420,0.1,completed,18000,0.7996,0.80036297000188,0.7996,0.799472657116175,"[[968, 282], [219, 1031]]"
+nearest_centroid,0.8,421,validation,420,0.1,completed,18000,0.8036,0.8042778824376098,0.8036000000000001,0.8034905520978964,"[[975, 275], [216, 1034]]"
+nearest_centroid,0.8,422,validation,420,0.1,completed,18000,0.802,0.8026743099346447,0.802,0.8018896604652928,"[[973, 277], [218, 1032]]"
+nearest_centroid,0.9,420,validation,420,0.1,completed,20250,0.8028,0.8035711192141831,0.8028,0.8026746905354776,"[[972, 278], [215, 1035]]"
+nearest_centroid,0.9,421,validation,420,0.1,completed,20250,0.802,0.8027209116879301,0.802,0.8018820484963928,"[[972, 278], [217, 1033]]"
+nearest_centroid,0.9,422,validation,420,0.1,completed,20250,0.7996,0.80036297000188,0.7996,0.799472657116175,"[[968, 282], [219, 1031]]"
+nearest_centroid,1.0,420,validation,420,0.1,completed,22500,0.8008,0.8016409266409266,0.8008,0.800661068738468,"[[968, 282], [216, 1034]]"
+nearest_centroid,1.0,421,validation,420,0.1,completed,22500,0.8008,0.8016409266409266,0.8008,0.800661068738468,"[[968, 282], [216, 1034]]"
+nearest_centroid,1.0,422,validation,420,0.1,completed,22500,0.8008,0.8016409266409266,0.8008,0.800661068738468,"[[968, 282], [216, 1034]]"
+logistic_regression,0.1,420,validation,420,0.1,completed,2250,0.8552,0.8558157605225298,0.8552,0.8551373266129858,"[[1043, 207], [155, 1095]]"
+logistic_regression,0.1,421,validation,420,0.1,completed,2250,0.8496,0.8497289240705694,0.8495999999999999,0.849586137858465,"[[1050, 200], [176, 1074]]"
+logistic_regression,0.1,422,validation,420,0.1,completed,2250,0.8548,0.8548183937855338,0.8548,0.8547981181836117,"[[1064, 186], [177, 1073]]"
+logistic_regression,0.2,420,validation,420,0.1,completed,4500,0.87,0.8702580550540504,0.87,0.8699773448525672,"[[1071, 179], [146, 1104]]"
+logistic_regression,0.2,421,validation,420,0.1,completed,4500,0.8816,0.8816156309762448,0.8815999999999999,0.8815987875715847,"[[1098, 152], [144, 1106]]"
+logistic_regression,0.2,422,validation,420,0.1,completed,4500,0.8752,0.8752038420873429,0.8752,0.8751996805111821,"[[1096, 154], [158, 1092]]"
+logistic_regression,0.3,420,validation,420,0.1,completed,6750,0.88,0.8801644743581862,0.88,0.879987019396018,"[[1087, 163], [137, 1113]]"
+logistic_regression,0.3,421,validation,420,0.1,completed,6750,0.8872,0.8872247823860727,0.8872,0.8871981951711227,"[[1104, 146], [136, 1114]]"
+logistic_regression,0.3,422,validation,420,0.1,completed,6750,0.88,0.8800009728024903,0.88,0.8799999231999509,"[[1099, 151], [149, 1101]]"
+logistic_regression,0.4,420,validation,420,0.1,completed,9000,0.8816,0.8816351714974052,0.8815999999999999,0.8815972720011469,"[[1096, 154], [142, 1108]]"
+logistic_regression,0.4,421,validation,420,0.1,completed,9000,0.8884,0.8884002485761591,0.8884000000000001,0.8883999821439972,"[[1111, 139], [140, 1110]]"
+logistic_regression,0.4,422,validation,420,0.1,completed,9000,0.8816,0.8816,0.8816,0.8816,"[[1102, 148], [148, 1102]]"
+logistic_regression,0.5,420,validation,420,0.1,completed,11250,0.8852,0.8852416677387827,0.8852,0.8851968957240604,"[[1100, 150], [137, 1113]]"
+logistic_regression,0.5,421,validation,420,0.1,completed,11250,0.8884,0.8884718517537004,0.8884000000000001,0.8883948393773728,"[[1102, 148], [131, 1119]]"
+logistic_regression,0.5,422,validation,420,0.1,completed,11250,0.8844,0.8844415812014228,0.8844,0.8843968740914754,"[[1099, 151], [138, 1112]]"
+logistic_regression,0.6,420,validation,420,0.1,completed,13500,0.8956,0.8956124064050648,0.8956,0.895599181497583,"[[1116, 134], [127, 1123]]"
+logistic_regression,0.6,421,validation,420,0.1,completed,13500,0.8956,0.8956306376365786,0.8956,0.8955979787768691,"[[1114, 136], [125, 1125]]"
+logistic_regression,0.6,422,validation,420,0.1,completed,13500,0.89,0.8900022464129393,0.89,0.8899998415997719,"[[1111, 139], [136, 1114]]"
+logistic_regression,0.7,420,validation,420,0.1,completed,15750,0.8912,0.8912040059290207,0.8912,0.891199721471287,"[[1116, 134], [138, 1112]]"
+logistic_regression,0.7,421,validation,420,0.1,completed,15750,0.8912,0.8912040059290207,0.8912,0.891199721471287,"[[1112, 138], [134, 1116]]"
+logistic_regression,0.7,422,validation,420,0.1,completed,15750,0.8936,0.8936,0.8936,0.8936,"[[1117, 133], [133, 1117]]"
+logistic_regression,0.8,420,validation,420,0.1,completed,18000,0.8928,0.8928010055705743,0.8928,0.8927999313919561,"[[1115, 135], [133, 1117]]"
+logistic_regression,0.8,421,validation,420,0.1,completed,18000,0.896,0.896,0.896,0.896,"[[1120, 130], [130, 1120]]"
+logistic_regression,0.8,422,validation,420,0.1,completed,18000,0.8916,0.8916062657002513,0.8916,0.8915995663982657,"[[1112, 138], [133, 1117]]"
+logistic_regression,0.9,420,validation,420,0.1,completed,20250,0.896,0.896004055081524,0.8959999999999999,0.8959997337593184,"[[1122, 128], [132, 1118]]"
+logistic_regression,0.9,421,validation,420,0.1,completed,20250,0.8968,0.8968010158106006,0.8968,0.8967999339519577,"[[1120, 130], [128, 1122]]"
+logistic_regression,0.9,422,validation,420,0.1,completed,20250,0.8968,0.8968091424826428,0.8968,0.896799405564576,"[[1118, 132], [126, 1124]]"
+logistic_regression,1.0,420,validation,420,0.1,completed,22500,0.8984,0.8984091793474922,0.8984000000000001,0.8983994147806291,"[[1120, 130], [124, 1126]]"
+logistic_regression,1.0,421,validation,420,0.1,completed,22500,0.8984,0.8984091793474922,0.8984000000000001,0.8983994147806291,"[[1120, 130], [124, 1126]]"
+logistic_regression,1.0,422,validation,420,0.1,completed,22500,0.8984,0.8984091793474922,0.8984000000000001,0.8983994147806291,"[[1120, 130], [124, 1126]]"
+mlp,0.1,420,validation,420,0.1,completed,2250,0.854,0.854190639569842,0.8540000000000001,0.8539803515961107,"[[1053, 197], [168, 1082]]"
+mlp,0.1,421,validation,420,0.1,completed,2250,0.844,0.8447944063121432,0.844,0.8439100922131147,"[[1085, 165], [225, 1025]]"
+mlp,0.1,422,validation,420,0.1,completed,2250,0.8436,0.8436002199041408,0.8435999999999999,0.843599974975996,"[[1055, 195], [196, 1054]]"
+mlp,0.2,420,validation,420,0.1,completed,4500,0.8756,0.8756117791853952,0.8755999999999999,0.8755990246963536,"[[1091, 159], [152, 1098]]"
+mlp,0.2,421,validation,420,0.1,completed,4500,0.8736,0.8736038257031753,0.8735999999999999,0.8735996764151717,"[[1090, 160], [156, 1094]]"
+mlp,0.2,422,validation,420,0.1,completed,4500,0.8692,0.8692021266042493,0.8692,0.8691998116477287,"[[1088, 162], [165, 1085]]"
+mlp,0.3,420,validation,420,0.1,completed,6750,0.8832,0.8833923709560509,0.8832,0.8831853467698989,"[[1090, 160], [132, 1118]]"
+mlp,0.3,421,validation,420,0.1,completed,6750,0.878,0.8782326281956454,0.878,0.8779812383952157,"[[1113, 137], [168, 1082]]"
+mlp,0.3,422,validation,420,0.1,completed,6750,0.8844,0.884406150498408,0.8844,0.8843995375981504,"[[1108, 142], [147, 1103]]"
+mlp,0.4,420,validation,420,0.1,completed,9000,0.8772,0.8772697798184752,0.8772,0.8771943214654245,"[[1105, 145], [162, 1088]]"
+mlp,0.4,421,validation,420,0.1,completed,9000,0.8896,0.8896359088453591,0.8896,0.8895974563253937,"[[1118, 132], [144, 1106]]"
+mlp,0.4,422,validation,420,0.1,completed,9000,0.8872,0.8873943790036088,0.8872,0.8871858485928474,"[[1095, 155], [127, 1123]]"
+mlp,0.5,420,validation,420,0.1,completed,11250,0.8824,0.8824793109099103,0.8824,0.882393903299947,"[[1094, 156], [138, 1112]]"
+mlp,0.5,421,validation,420,0.1,completed,11250,0.8832,0.8832156965149293,0.8832,0.8831988039557526,"[[1100, 150], [142, 1108]]"
+mlp,0.5,422,validation,420,0.1,completed,11250,0.8916,0.8917326249975192,0.8916,0.8915908242473642,"[[1126, 124], [147, 1103]]"
+mlp,0.6,420,validation,420,0.1,completed,13500,0.892,0.8920250896057347,0.892,0.8919982719723516,"[[1120, 130], [140, 1110]]"
+mlp,0.6,421,validation,420,0.1,completed,13500,0.896,0.8961460352744436,0.8959999999999999,0.8959904144765982,"[[1108, 142], [118, 1132]]"
+mlp,0.6,422,validation,420,0.1,completed,13500,0.8972,0.8972124565826385,0.8972,0.8971991940416812,"[[1125, 125], [132, 1118]]"
+mlp,0.7,420,validation,420,0.1,completed,15750,0.8936,0.8936010076185795,0.8936,0.8935999319039565,"[[1116, 134], [132, 1118]]"
+mlp,0.7,421,validation,420,0.1,completed,15750,0.8968,0.8968822975132124,0.8968,0.8967946498346475,"[[1112, 138], [120, 1130]]"
+mlp,0.7,422,validation,420,0.1,completed,15750,0.8964,0.896420550441335,0.8964000000000001,0.896398657326599,"[[1125, 125], [134, 1116]]"
+mlp,0.8,420,validation,420,0.1,completed,18000,0.898,0.8980022924932047,0.898,0.8979998531197886,"[[1121, 129], [126, 1124]]"
+mlp,0.8,421,validation,420,0.1,completed,18000,0.9,0.9000040960419435,0.8999999999999999,0.8999997439993446,"[[1123, 127], [123, 1127]]"
+mlp,0.8,422,validation,420,0.1,completed,18000,0.8996,0.8996739236889255,0.8996,0.899595357289321,"[[1133, 117], [134, 1116]]"
+mlp,0.9,420,validation,420,0.1,completed,20250,0.902,0.9020023155333374,0.902,0.9019998588797968,"[[1129, 121], [124, 1126]]"
+mlp,0.9,421,validation,420,0.1,completed,20250,0.8984,0.898401019906611,0.8984,0.8983999349759584,"[[1124, 126], [128, 1122]]"
+mlp,0.9,422,validation,420,0.1,completed,20250,0.9032,0.903204128810279,0.9032,0.9031997521913656,"[[1131, 119], [123, 1127]]"
+mlp,1.0,420,validation,420,0.1,completed,22500,0.9016,0.9016658089261345,0.9016,0.9015959693709055,"[[1135, 115], [131, 1119]]"
+mlp,1.0,421,validation,420,0.1,completed,22500,0.9048,0.9048093268068896,0.9048,0.9047994516448414,"[[1134, 116], [122, 1128]]"
+mlp,1.0,422,validation,420,0.1,completed,22500,0.904,0.9041489854820081,0.9039999999999999,0.9039911518245523,"[[1118, 132], [108, 1142]]"
+naive_bayes,0.1,420,validation,420,0.1,completed,2250,0.8248,0.8251004448270913,0.8248,0.8247595124377536,"[[1050, 200], [238, 1012]]"
+naive_bayes,0.1,421,validation,420,0.1,completed,2250,0.8108,0.8121763731421288,0.8108,0.8105912260730268,"[[1055, 195], [278, 972]]"
+naive_bayes,0.1,422,validation,420,0.1,completed,2250,0.8156,0.8162121867936325,0.8156,0.8155107071822763,"[[1047, 203], [258, 992]]"
+naive_bayes,0.2,420,validation,420,0.1,completed,4500,0.8284,0.8286021034376984,0.8284,0.8283736107263853,"[[1051, 199], [230, 1020]]"
+naive_bayes,0.2,421,validation,420,0.1,completed,4500,0.8308,0.8315386149880148,0.8308,0.8307057098521593,"[[1068, 182], [241, 1009]]"
+naive_bayes,0.2,422,validation,420,0.1,completed,4500,0.8372,0.8380049384806955,0.8371999999999999,0.8371030176525897,"[[1077, 173], [234, 1016]]"
+naive_bayes,0.3,420,validation,420,0.1,completed,6750,0.8384,0.8388997279828945,0.8384,0.8383404058071968,"[[1072, 178], [226, 1024]]"
+naive_bayes,0.3,421,validation,420,0.1,completed,6750,0.8372,0.8384843993624448,0.8371999999999999,0.83704541476226,"[[1085, 165], [242, 1008]]"
+naive_bayes,0.3,422,validation,420,0.1,completed,6750,0.8412,0.8424327579285427,0.8412,0.8410569512561306,"[[1089, 161], [236, 1014]]"
+naive_bayes,0.4,420,validation,420,0.1,completed,9000,0.8416,0.8421044535430164,0.8416,0.8415415858902225,"[[1076, 174], [222, 1028]]"
+naive_bayes,0.4,421,validation,420,0.1,completed,9000,0.836,0.8367249553598917,0.836,0.835911681103237,"[[1074, 176], [234, 1016]]"
+naive_bayes,0.4,422,validation,420,0.1,completed,9000,0.848,0.8489728805553274,0.848,0.8478939881940117,"[[1093, 157], [223, 1027]]"
+naive_bayes,0.5,420,validation,420,0.1,completed,11250,0.8424,0.8432444362322411,0.8424,0.8423030100432971,"[[1084, 166], [228, 1022]]"
+naive_bayes,0.5,421,validation,420,0.1,completed,11250,0.8416,0.8424424632503901,0.8415999999999999,0.8415025177084914,"[[1083, 167], [229, 1021]]"
+naive_bayes,0.5,422,validation,420,0.1,completed,11250,0.8488,0.8497167615072856,0.8488,0.8487008445855075,"[[1093, 157], [221, 1029]]"
+naive_bayes,0.6,420,validation,420,0.1,completed,13500,0.8432,0.8439404901176035,0.8432,0.8431155585182168,"[[1083, 167], [225, 1025]]"
+naive_bayes,0.6,421,validation,420,0.1,completed,13500,0.8464,0.8470005051942691,0.8464,0.846333517733112,"[[1084, 166], [218, 1032]]"
+naive_bayes,0.6,422,validation,420,0.1,completed,13500,0.8512,0.8521818265834222,0.8512,0.8510962200215062,"[[1097, 153], [219, 1031]]"
+naive_bayes,0.7,420,validation,420,0.1,completed,15750,0.8436,0.8449087770490391,0.8435999999999999,0.8434514918232032,"[[1093, 157], [234, 1016]]"
+naive_bayes,0.7,421,validation,420,0.1,completed,15750,0.8484,0.8490274676201888,0.8484,0.8483318342595896,"[[1087, 163], [216, 1034]]"
+naive_bayes,0.7,422,validation,420,0.1,completed,15750,0.8492,0.8500892827925783,0.8492,0.8491041751153653,"[[1093, 157], [220, 1030]]"
+naive_bayes,0.8,420,validation,420,0.1,completed,18000,0.8476,0.848601518217779,0.8475999999999999,0.847490461549103,"[[1093, 157], [224, 1026]]"
+naive_bayes,0.8,421,validation,420,0.1,completed,18000,0.85,0.8510084331882124,0.8500000000000001,0.8498921865640778,"[[1096, 154], [221, 1029]]"
+naive_bayes,0.8,422,validation,420,0.1,completed,18000,0.8508,0.8518721685725272,0.8508,0.8506862587644765,"[[1098, 152], [221, 1029]]"
+naive_bayes,0.9,420,validation,420,0.1,completed,20250,0.848,0.8490329140445068,0.848,0.84788746105919,"[[1094, 156], [224, 1026]]"
+naive_bayes,0.9,421,validation,420,0.1,completed,20250,0.85,0.851132838809882,0.85,0.8498789183403765,"[[1098, 152], [223, 1027]]"
+naive_bayes,0.9,422,validation,420,0.1,completed,20250,0.8532,0.8543431961932866,0.8532,0.853081501415782,"[[1102, 148], [219, 1031]]"
+naive_bayes,1.0,420,validation,420,0.1,completed,22500,0.8536,0.8547123780174628,0.8536,0.8534851323437576,"[[1102, 148], [218, 1032]]"
+naive_bayes,1.0,421,validation,420,0.1,completed,22500,0.8536,0.8547123780174628,0.8536,0.8534851323437576,"[[1102, 148], [218, 1032]]"
+naive_bayes,1.0,422,validation,420,0.1,completed,22500,0.8536,0.8547123780174628,0.8536,0.8534851323437576,"[[1102, 148], [218, 1032]]"

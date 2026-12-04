@@ -1,0 +1,6 @@
+model_name,a,b,difference,ci_low,ci_high,reviews,different
+control,unigram,unigram+bigram,0.0,0.0,0.0,25000,False
+logistic_regression,unigram,unigram+bigram,-0.014706666666666665,-0.017613666666666666,-0.011973333333333334,25000,True
+mlp,unigram,unigram+bigram,-0.02064,-0.023386666666666667,-0.017799000000000006,25000,True
+naive_bayes,unigram,unigram+bigram,-0.04564,-0.049121,-0.0422,25000,True
+nearest_centroid,unigram,unigram+bigram,-0.0264,-0.0292,-0.02368,25000,True

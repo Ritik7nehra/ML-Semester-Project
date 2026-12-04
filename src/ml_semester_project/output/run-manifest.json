@@ -1,15 +1,15 @@
 {
-  "created_utc": "2026-11-29T19:24:32+00:00",
-  "runtime_seconds": 218,
+  "created_utc": "2026-12-04T06:17:27+00:00",
+  "runtime_seconds": 124,
   "code": {
-    "commit": null,
-    "uncommitted_changes": null
+    "commit": "29ad77c32bf43116393796af6d36ebd4bd4c7d60",
+    "uncommitted_changes": true
   },
   "environment": {
     "python": "3.13.18",
     "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
     "packages": {
-      "numpy": "2.5.5",
+      "numpy": "2.5.4",
       "pandas": "3.1.1",
       "scikit-learn": "1.9.1",
       "scipy": "1.18.1",
@@ -93,7 +93,6 @@
     "final_test_training_rows": 25000
   },
   "features": {
-    "name": "unigram",
     "ngram_range": [
       1,
       1
@@ -103,20 +102,19 @@
   "experiments": {
     "vocabulary_stress": {
       "min_document_frequency_levels": [
-        5,
+        1,
         10,
-        20,
-        50,
+        30,
         100,
-        200,
-        500
+        300,
+        1000,
+        3000
       ],
-      "reference_level": 5
+      "reference_level": 1
     },
     "ngram_ablation": {
       "feature_arms": [
         {
-          "name": "unigram",
           "ngram_range": [
             1,
             1
@@ -124,7 +122,6 @@
           "min_document_frequency": 5
         },
         {
-          "name": "unigram_bigram",
           "ngram_range": [
             1,
             2
@@ -135,14 +132,30 @@
     }
   },
   "model_settings": {
+    "logistic_regression": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "tol": 0.0001,
+      "C": 3.0
+    },
     "mlp": {
+      "activation": "relu",
+      "solver": "adam",
+      "batch_size": "auto",
       "early_stopping": true,
       "validation_fraction": 0.1,
+      "n_iter_no_change": 3,
+      "max_iter": 50,
+      "tol": 0.0001,
       "hidden_layer_sizes": [
-        64
+        32
       ],
-      "alpha": 0.0001,
-      "max_iter": 200
+      "learning_rate_init": 0.001,
+      "alpha": 0.0001
+    },
+    "naive_bayes": {
+      "fit_prior": true,
+      "alpha": 0.01
     }
   }
 }
