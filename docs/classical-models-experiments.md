@@ -226,9 +226,10 @@ On one macOS machine, Python 3.13.18, with the locked package versions:
 pass, none skipped). The checks in section 9 were run with separate scripts that
 are not part of the repository.
 
-The result files were produced from a working tree with uncommitted changes, and
-`run-manifest.json` says so. Re-run the main entry point after committing to
-record the commit that holds the code.
+After the code was committed, the main entry point was run again: every result
+file and chart came out identical, and `run-manifest.json` records that commit
+with no uncommitted changes. The other experiments ran just before the commit
+with the same model and experiment code.
 
 ## 13. Assistance disclosure
 
